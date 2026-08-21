@@ -1,6 +1,6 @@
 # Hi there, I'm Uzair 👋
 
-### Full-Stack Developer in the Making 💻
+### Full-Stack Developer💻
 
 I'm a **B.Sc. IT student** focused on becoming a strong **MERN Stack Developer** and building real-world applications that go beyond tutorials.
 
@@ -23,6 +23,9 @@ I'm currently strengthening my fundamentals, building projects from scratch, und
 
 ## 🛠️ Tech Stack
 
+### Programming Languages
+`Python` `C` `JavaScript` `C++`
+
 ### Frontend
 `HTML` `CSS` `JavaScript` `React.js` `Vite`
 
@@ -30,7 +33,7 @@ I'm currently strengthening my fundamentals, building projects from scratch, und
 `Node.js` `Express.js`
 
 ### Database
-`MongoDB`
+`MongoDB` `MySQL`
 
 ### Tools
 `Git` `GitHub` `VS Code`
@@ -87,6 +90,8 @@ I'm working toward becoming a developer who can take an idea from:
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with other developers, learning from experienced engineers, collaborating on interesting projects, and discovering new opportunities.
+Instagram: uzxir.khn
+email: uzairbusiness145@gmail.com
 
 ### Thanks for visiting my profile! 👋
 
