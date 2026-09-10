@@ -45,19 +45,12 @@ I'm currently strengthening my fundamentals, building projects from scratch, und
 
 ## 📌 Featured Projects
 
-### 🔗 FIELDLINK
+### 🔗 WEFIX
 
 A full-stack MERN application built to strengthen my understanding of real-world application architecture, APIs, databases, authentication, and frontend-backend integration.
 
 **Tech:** React • Node.js • Express • MongoDB
 
-### 🔐 VAULTIQ
-
-A second full-stack project focused on taking my MERN knowledge further through a more polished and production-oriented application.
-
-**Tech:** React • Node.js • Express • MongoDB
-
----
 
 ## 🎯 My Goal
 
